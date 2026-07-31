@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Usuario | Bavaria</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        .container{
+
+            width:700px;
+            margin:40px auto;
+            background:white;
+            border-radius:10px;
+            padding:30px;
+            box-shadow:0 0 10px rgba(0,0,0,.2);
+
+        }
+
+        h2{
+
+            text-align:center;
+            color:#0b2240;
+            margin-bottom:25px;
+
+        }
+
+        .grupo{
+
+            margin-bottom:18px;
+
+        }
+
+        label{
+
+            display:block;
+            margin-bottom:8px;
+            font-weight:bold;
+
+        }
+
+        input{
+
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:5px;
+
+        }
+
+        button{
+
+            width:100%;
+            padding:14px;
+            background:#ffbc00;
+            color:#0b2240;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-weight:bold;
+
+        }
+
+        button:hover{
+
+            background:#e3a700;
+
+        }
+
+        a{
+
+            text-decoration:none;
+            color:#0b2240;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Registrar Usuario</h2>
+
+    <form th:action="@{/usuarios/save}" th:object="${usuario}" method="post">
+
+        <input type="hidden" th:field="*{id}">
+
+        <div class="grupo">
+
+            <label>Nombre</label>
+
+            <input type="text" th:field="*{nombre}" required>
+
+        </div>
+
+        <div class="grupo">
+
+            <label>Correo</label>
+
+            <input type="email" th:field="*{correo}" required>
+
+        </div>
+
+        <div class="grupo">
+
+            <label>Usuario</label>
+
+            <input type="text" th:field="*{username}" required>
+
+        </div>
+
+        <div class="grupo">
+
+            <label>Contraseña</label>
+
+            <input type="password" th:field="*{password}" required>
+
+        </div>
+
+        <button type="submit">
+
+            Guardar Usuario
+
+        </button>
+
+    </form>
+
+    <br>
+
+    <center>
+
+        <a th:href="@{/usuarios}">Volver</a>
+
+    </center>
+
+</div>
+
+</body>
+</html>
