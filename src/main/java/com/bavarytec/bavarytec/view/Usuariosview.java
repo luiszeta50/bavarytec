@@ -21,7 +21,7 @@ public class Usuariosview
     public String lista(Model model)
     {
         model.addAttribute("usuarios", Usuariosrepository.findAll());
-        return "usuarios/list";
+        return "usuarios/lista";
     }
 
     @GetMapping("/view/usuarios/form")
@@ -37,7 +37,7 @@ public class Usuariosview
     public String save(@ModelAttribute Usuarios usuarios, RedirectAttributes ra)
     {
         Usuariosrepository.save(usuarios);
-        ra.addAttribute("message", "Usuario creado con exito");
+        ra.addFlashAttribute("message", "Usuario creado con exito");
         return "redirect:/view/usuarios";
     }
 
@@ -46,15 +46,17 @@ public class Usuariosview
     {
         Usuarios usuarios = Usuariosrepository.findById(id).orElse(null);
         model.addAttribute("usuarios", usuarios);
-        return "redirect:/view/usuarios";
+        return "usuarios/form";
     }
 
     @PostMapping("/view/usuarios/delete/{id}")
     public String delete(@PathVariable Long id, RedirectAttributes ra)
     {
         Usuariosrepository.deleteById(id);
-        ra.addAttribute("message", "Usuario eliminado con exito");
+        ra.addFlashAttribute("message", "Usuario eliminado con exito");
         return "redirect:/view/usuarios";
+
+
     }
 
 }

@@ -36,7 +36,7 @@ public class Usuarios
     @NotBlank(message = "El telefono es obligatorio")
     private String telefono;
 
-    private long rol;
+    private String rol;
 
     @NotBlank(message = "la contraseña es obligatorio")
     private String contrasena;
