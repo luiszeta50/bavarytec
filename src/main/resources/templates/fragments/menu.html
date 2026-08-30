@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Menú Principal - BavaryTec</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+<!-- =========================
+     BARRA DE NAVEGACIÓN
+========================= -->
+
+<nav style="background-color: #1565C0;"
+     class="text-white shadow-lg">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="flex justify-between items-center h-16">
+
+            <!-- LOGO -->
+
+            <div class="flex items-center">
+
+                <div class="bg-white text-blue-800
+                            w-10 h-10 rounded-lg
+                            flex items-center justify-center
+                            font-bold text-lg mr-3">
+
+                    BT
+
+                </div>
+
+                <div>
+
+                    <h1 class="font-bold text-xl">
+                        BavaryTec
+                    </h1>
+
+                    <p class="text-xs text-blue-100">
+                        Sistema de Gestión
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- OPCIONES -->
+
+            <div class="hidden md:flex items-center space-x-6">
+
+                <a th:href="@{/menu}"
+                   class="hover:text-blue-100 transition">
+
+                    Inicio
+
+                </a>
+
+                <a th:href="@{/view/usuarios}"
+                   class="hover:text-blue-100 transition">
+
+                    Usuarios
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================
+     CONTENIDO PRINCIPAL
+========================= -->
+
+<main class="max-w-7xl mx-auto px-6 py-10">
+
+
+    <!-- TITULO -->
+
+    <div class="mb-10">
+
+        <h2 class="text-3xl font-bold text-slate-900">
+
+            Menú Principal
+
+        </h2>
+
+        <p class="text-gray-600 mt-2">
+
+            Bienvenido al sistema de gestión de BavaryTec.
+
+        </p>
+
+    </div>
+
+
+    <!-- =========================
+         TARJETAS
+    ========================= -->
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+        <!-- USUARIOS -->
+
+        <div class="bg-white rounded-xl shadow-md
+                    p-6 hover:shadow-xl
+                    transition duration-300">
+
+            <div class="flex items-center mb-5">
+
+                <div style="background-color: #E3F2FD; color: #1565C0;"
+                     class="w-12 h-12 rounded-lg
+                            flex items-center justify-center
+                            text-2xl">
+
+                    👥
+
+                </div>
+
+                <h3 class="text-xl font-bold
+                           text-slate-900 ml-4">
+
+                    Usuarios
+
+                </h3>
+
+            </div>
+
+            <p class="text-gray-600 mb-6">
+
+                Administra los usuarios registrados
+                en el sistema.
+
+            </p>
+
+            <a th:href="@{/view/usuarios}"
+               style="background-color: #1565C0;"
+               class="block text-center
+                      text-white
+                      px-4 py-3
+                      rounded-lg
+                      font-medium
+                      hover:opacity-90
+                      transition">
+
+                Ver usuarios
+
+            </a>
+
+        </div>
+
+
+        <!-- REGISTRAR USUARIO -->
+
+        <div class="bg-white rounded-xl shadow-md
+                    p-6 hover:shadow-xl
+                    transition duration-300">
+
+            <div class="flex items-center mb-5">
+
+                <div style="background-color: #E3F2FD; color: #1565C0;"
+                     class="w-12 h-12 rounded-lg
+                            flex items-center justify-center
+                            text-2xl">
+
+                    ➕
+
+                </div>
+
+                <h3 class="text-xl font-bold
+                           text-slate-900 ml-4">
+
+                    Registrar usuario
+
+                </h3>
+
+            </div>
+
+            <p class="text-gray-600 mb-6">
+
+                Crea un nuevo usuario y registra
+                sus datos en el sistema.
+
+            </p>
+
+            <a th:href="@{/view/usuarios/nuevo}"
+               style="background-color: #1565C0;"
+               class="block text-center
+                      text-white
+                      px-4 py-3
+                      rounded-lg
+                      font-medium
+                      hover:opacity-90
+                      transition">
+
+                Nuevo usuario
+
+            </a>
+
+        </div>
+
+
+        <!-- API -->
+
+        <div class="bg-white rounded-xl shadow-md
+                    p-6 hover:shadow-xl
+                    transition duration-300">
+
+            <div class="flex items-center mb-5">
+
+                <div style="background-color: #E3F2FD; color: #1565C0;"
+                     class="w-12 h-12 rounded-lg
+                            flex items-center justify-center
+                            text-2xl">
+
+                    ⚙️
+
+                </div>
+
+                <h3 class="text-xl font-bold
+                           text-slate-900 ml-4">
+
+                    API de Usuarios
+
+                </h3>
+
+            </div>
+
+            <p class="text-gray-600 mb-6">
+
+                Consulta los usuarios mediante
+                la API REST del sistema.
+
+            </p>
+
+            <a th:href="@{/api/usuarios}"
+               style="background-color: #E3F2FD; color: #1565C0;"
+               class="block text-center
+                      px-4 py-3
+                      rounded-lg
+                      font-medium
+                      hover:opacity-90
+                      transition">
+
+                Consultar API
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         INFORMACIÓN DEL SISTEMA
+    ========================= -->
+
+    <div class="mt-10 bg-white rounded-xl
+                shadow-md p-6
+                border-l-4"
+         style="border-color: #1565C0;">
+
+        <h3 class="text-xl font-bold
+                   text-slate-900 mb-3">
+
+            Sistema de Gestión BavaryTec
+
+        </h3>
+
+        <p class="text-gray-600">
+
+            Desde este menú puedes administrar
+            los usuarios del sistema, registrar
+            nuevos usuarios y consultar la
+            información mediante la API REST.
+
+        </p>
+
+    </div>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer style="background-color: #1565C0;"
+        class="text-white mt-10 py-5">
+
+    <div class="max-w-7xl mx-auto px-6 text-center">
+
+        <p class="text-sm text-blue-100">
+
+            © 2026 BavaryTec - Sistema de Gestión
+
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>

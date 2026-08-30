@@ -1,0 +1,174 @@
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:40px;
+}
+
+/* ==========================
+   TITULOS
+========================== */
+
+h1{
+    color:#0d47a1;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+h2{
+    color:#1565c0;
+    margin:25px 0;
+    text-align:center;
+}
+
+hr{
+    margin:20px 0;
+    border:none;
+    height:1px;
+    background:#dcdcdc;
+}
+
+/* ==========================
+   BOTON REGISTRAR
+========================== */
+
+a{
+    text-decoration:none;
+}
+
+a[href*="form"]{
+    display:inline-block;
+    background:#1976d2;
+    color:white;
+    padding:12px 20px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+a[href*="form"]:hover{
+    background:#0d47a1;
+    transform:scale(1.05);
+}
+
+/* ==========================
+   TABLA
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+thead{
+    background:#1565c0;
+    color:white;
+}
+
+th{
+    padding:15px;
+    text-align:center;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+}
+
+tbody tr:nth-child(even){
+    background:#f5f5f5;
+}
+
+tbody tr:hover{
+    background:#e3f2fd;
+    transition:.3s;
+}
+
+/* ==========================
+   BOTON EDITAR
+========================== */
+
+td a{
+    display:inline-block;
+    background:#43a047;
+    color:white;
+    padding:8px 15px;
+    border-radius:6px;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+td a:hover{
+    background:#2e7d32;
+}
+
+/* ==========================
+   BOTON ELIMINAR
+========================== */
+
+button{
+    background:#e53935;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    background:#b71c1c;
+}
+
+/* ==========================
+   MENSAJE SIN DATOS
+========================== */
+
+tbody tr td[colspan]{
+    color:#666;
+    font-size:18px;
+    padding:30px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+    body{
+        padding:15px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+}
+
